@@ -11,6 +11,14 @@ Key business insights derived from the analysis include identifying high-perform
 
 This project demonstrates the practical application of data analytics, business intelligence, and visualization techniques in solving real-world business problems and highlights the power of data-driven decision-making in the e-commerce industry.
 
+Key Insights
+
+- Total Cashback Amount: 929.99K
+- Average Cashback by City Tier: 178.24
+- Average Customer Rating: 4.20
+- Debit Card is the most preferred payment method
+- Watches represent the highest-priced product category
+- Positive reviews highlight comfort, quality, and style
 Tools Used: Power BI, Power Query, DAX, Microsoft Excel, Python, CSV Datasets.
 
 Domain: Data Analytics | Business Intelligence | E-Commerce Analytics | Data Visualization 
